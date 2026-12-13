@@ -1,0 +1,18 @@
+/* layout: board and priors on the left, scores on the right; one column on phones */
+:root { --bg:#f3f5f4; --panel:#ffffff; --ink:#17201c; --muted:#5b6661; --line:#d3d9d6; --bad:#b3362b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121413; --panel:#1b1e1d; --ink:#eef1ef; --muted:#9aa5a0; --line:#363c39; --bad:#e5675b; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#121413; --panel:#1b1e1d; --ink:#eef1ef; --muted:#9aa5a0; --line:#363c39; --bad:#e5675b; color-scheme:dark }
+body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+.font-display { font-family:'Zilla Slab',Rockwell,Georgia,serif; }
+:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+
+/* app-like behaviour on phones */
+html { -webkit-text-size-adjust:100%; overscroll-behavior-y:none; -webkit-tap-highlight-color:transparent; }
+body { padding-top:env(safe-area-inset-top,0px); padding-bottom:max(16px,env(safe-area-inset-bottom,0px)); min-height:100dvh; }
+button, input, select, summary, label { touch-action:manipulation; }
+@media (pointer:coarse) {
+  button, select, input:not([type=range]):not([type=checkbox]):not([type=radio]) { min-height:44px; }
+  input, select, textarea { font-size:16px !important; }
+  .aspect-square { min-height:0 !important; }
+}
+@media (display-mode:standalone) { body { user-select:none; -webkit-user-select:none; } input, textarea { user-select:text; -webkit-user-select:text; } }

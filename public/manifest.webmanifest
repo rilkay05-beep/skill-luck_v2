@@ -1,0 +1,41 @@
+{
+  "name": "Wordle Skill & Luck Calculator",
+  "short_name": "Wordle S&L",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121413",
+  "theme_color": "#17201c",
+  "description": "Score each Wordle guess for skill and luck.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./",
+  "lang": "en",
+  "orientation": "portrait",
+  "categories": [
+    "games",
+    "utilities"
+  ],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ]
+}
